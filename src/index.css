@@ -1,0 +1,300 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Semantic Theme Tokens — 4 Themes x Dark/Light Mode */
+:root,
+[data-theme="space"] {
+  --font-display: "Outfit", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --bg-canvas: #f4f6fb;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #e9eef8;
+  --bg-elevated: #ffffff;
+  --border-subtle: rgba(15, 23, 42, 0.11);
+  --text-primary: #0b1224;
+  --text-secondary: #3b4764;
+  --text-muted: #5d6a85;
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-secondary: #0284c7;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(79, 70, 229, 0.12);
+  --accent-glow: rgba(79, 70, 229, 0.25);
+  --status-ok: #047857;
+  --status-ok-bg: rgba(4, 120, 87, 0.12);
+  --status-warn: #b45309;
+  --status-warn-bg: rgba(180, 83, 9, 0.12);
+  --status-alert: #be123c;
+  --status-alert-bg: rgba(190, 18, 60, 0.12);
+  --radius-card: 16px;
+}
+
+.dark,
+.dark[data-theme="space"] {
+  --bg-canvas: #060b1c;
+  --bg-surface: #0d1630;
+  --bg-surface-alt: #131f42;
+  --bg-elevated: #17254d;
+  --border-subtle: rgba(148, 179, 255, 0.16);
+  --text-primary: #f1f5ff;
+  --text-secondary: #c2cde8;
+  --text-muted: #8a99bd;
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-secondary: #a78bfa;
+  --accent-contrast: #061024;
+  --accent-soft: rgba(56, 189, 248, 0.15);
+  --accent-glow: rgba(56, 189, 248, 0.28);
+  --status-ok: #34d399;
+  --status-ok-bg: rgba(52, 211, 153, 0.14);
+  --status-warn: #fbbf24;
+  --status-warn-bg: rgba(251, 191, 36, 0.14);
+  --status-alert: #fb7185;
+  --status-alert-bg: rgba(251, 113, 133, 0.16);
+}
+
+/* Theme 2: Cyber Gaming */
+[data-theme="cyber"] {
+  --bg-canvas: #f2f7f6;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #e4eeec;
+  --bg-elevated: #ffffff;
+  --border-subtle: rgba(6, 78, 59, 0.14);
+  --text-primary: #06211d;
+  --text-secondary: #22443e;
+  --text-muted: #4b6e68;
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --accent-secondary: #c026d3;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(15, 118, 110, 0.12);
+  --accent-glow: rgba(15, 118, 110, 0.25);
+}
+.dark[data-theme="cyber"] {
+  --bg-canvas: #070d14;
+  --bg-surface: #0e1824;
+  --bg-surface-alt: #152233;
+  --bg-elevated: #1b2c40;
+  --border-subtle: rgba(45, 212, 191, 0.2);
+  --text-primary: #ecfdf9;
+  --text-secondary: #b9ddd8;
+  --text-muted: #7aa3a0;
+  --accent: #2dd4bf;
+  --accent-hover: #5eead4;
+  --accent-secondary: #f472b6;
+  --accent-contrast: #051c19;
+  --accent-soft: rgba(45, 212, 191, 0.15);
+  --accent-glow: rgba(45, 212, 191, 0.28);
+}
+
+/* Theme 3: Colorful Education */
+[data-theme="colorful"] {
+  --bg-canvas: #fdf9f3;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #f5eee2;
+  --bg-elevated: #ffffff;
+  --border-subtle: rgba(120, 53, 15, 0.12);
+  --text-primary: #1f1a16;
+  --text-secondary: #4a4037;
+  --text-muted: #736559;
+  --accent: #ea580c;
+  --accent-hover: #c2410c;
+  --accent-secondary: #0284c7;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(234, 88, 12, 0.12);
+  --accent-glow: rgba(234, 88, 12, 0.22);
+}
+.dark[data-theme="colorful"] {
+  --bg-canvas: #141226;
+  --bg-surface: #1d1a36;
+  --bg-surface-alt: #272347;
+  --bg-elevated: #2f2b57;
+  --border-subtle: rgba(251, 191, 36, 0.18);
+  --text-primary: #fff8ed;
+  --text-secondary: #d9cfe8;
+  --text-muted: #a196b8;
+  --accent: #fb923c;
+  --accent-hover: #fdba74;
+  --accent-secondary: #38bdf8;
+  --accent-contrast: #1b0f05;
+  --accent-soft: rgba(251, 146, 60, 0.16);
+  --accent-glow: rgba(251, 146, 60, 0.28);
+}
+
+/* Theme 4: Premium Gaming */
+[data-theme="premium"] {
+  --bg-canvas: #f5f3ee;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #ebe7dd;
+  --bg-elevated: #ffffff;
+  --border-subtle: rgba(28, 25, 23, 0.12);
+  --text-primary: #1c1917;
+  --text-secondary: #44403c;
+  --text-muted: #6b655e;
+  --accent: #a16207;
+  --accent-hover: #854d0e;
+  --accent-secondary: #334155;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(161, 98, 7, 0.12);
+  --accent-glow: rgba(161, 98, 7, 0.24);
+}
+.dark[data-theme="premium"] {
+  --bg-canvas: #0c0d10;
+  --bg-surface: #15171d;
+  --bg-surface-alt: #1d2028;
+  --bg-elevated: #252934;
+  --border-subtle: rgba(234, 179, 8, 0.2);
+  --text-primary: #faf8f2;
+  --text-secondary: #d6d1c4;
+  --text-muted: #989285;
+  --accent: #eab308;
+  --accent-hover: #facc15;
+  --accent-secondary: #94a3b8;
+  --accent-contrast: #171204;
+  --accent-soft: rgba(234, 179, 8, 0.15);
+  --accent-glow: rgba(234, 179, 8, 0.28);
+}
+
+/* Accessibility Overrides */
+[data-text-size="large"] {
+  font-size: 112.5%;
+}
+[data-text-size="xl"] {
+  font-size: 122%;
+}
+[data-contrast="high"] {
+  --border-subtle: rgba(255, 255, 255, 0.55);
+}
+html:not(.dark)[data-contrast="high"] {
+  --border-subtle: rgba(15, 23, 42, 0.65);
+}
+[data-reduced-motion="true"] *,
+[data-reduced-motion="true"] *::before,
+[data-reduced-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+html {
+  font-family: var(--font-body);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+}
+.surface-alt {
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+}
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease, opacity 150ms ease;
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+.btn-secondary {
+  background-color: var(--bg-surface-alt);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  font-weight: 600;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+.btn-secondary:hover:not(:disabled) {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+/* Subtle static starfield texture for dark Space Adventure canvas */
+.dark[data-theme="space"] .cosmic-canvas-bg {
+  background-image:
+    radial-gradient(1.5px 1.5px at 20px 30px, rgba(226, 232, 255, 0.35), transparent),
+    radial-gradient(1px 1px at 90px 140px, rgba(186, 230, 253, 0.3), transparent),
+    radial-gradient(1.5px 1.5px at 210px 80px, rgba(196, 181, 253, 0.25), transparent),
+    radial-gradient(1px 1px at 310px 210px, rgba(255, 255, 255, 0.25), transparent),
+    radial-gradient(ellipse 65% 45% at 85% 10%, rgba(56, 189, 248, 0.08), transparent),
+    radial-gradient(ellipse 55% 40% at 15% 85%, rgba(167, 139, 250, 0.07), transparent);
+  background-size: 360px 280px, 360px 280px, 360px 280px, 360px 280px, 100% 100%, 100% 100%;
+}
+
+/* Subtle float animation for decorative visuals (respects reduced motion) */
+@keyframes orbitFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+.animate-orbit-float {
+  animation: orbitFloat 6s ease-in-out infinite;
+}
+
+/* Smooth page enter */
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-page-in {
+  animation: fadeSlideIn 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Focus accessibility ring */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.48);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "EduPlay AI – Level Up Every Learner",
+  "description": "An intelligent Space Adventure educational gaming platform covering Physics, Chemistry, and Mathematics with interactive visual simulations, 8 playable games, AI Learning Twin, Space Mentor, AI Rescue Missions, and Teacher Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
